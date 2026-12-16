@@ -132,11 +132,11 @@ def register():
        'Put the right tool in its slot: it stops before the tool breaks.'],
       [C], deps=['bubie'], sub=('8 profissões disponíveis', '8 available jobs'))
     q(c, 'visual', -2.5, 2, ('Editar meu Bubie', 'Edit my Bubie'),
-      ['Na aba &eStatus&r do menu, &e✎ Editar meu Bubie&r troca a cor do casco, do moletom e da luz da tela, os olhos e a boca.',
-       'Todo mundo no servidor vê o seu visual.'],
-      ['In the &eStatus&r tab of the menu, &e✎ Edit my Bubie&r changes the casing, hoodie and screen-light colours, the eyes and the mouth.',
-       'Everyone on the server sees your look.'],
-      [C], deps=['bubie'], optional=True, sub=('Cores, olhos e boca', 'Colors, eyes & mouth'))
+      ['Na aba &eStatus&r do menu, &e✎ Editar meu Bubie&r troca as cores, olhos, boca, &e6 roupas 3D&r (Papai Noel, Elfo, Maid, Mago Estrelado, Astronauta e Gatinho) e o &eFirmware&r.',
+       'Dê carinho (&bP&r ou pena), alimente com &eredstone&r na mão ou leve nas costas (&bV&r) para ativar passivas do Firmware (regen sutil, velocidade, ímã/radar ou tochas automáticas), Escudo SOS e transbordo pro Drive!'],
+      ['In the &eStatus&r tab, &e✎ Edit my Bubie&r customizes colours, eyes, mouth, &e6 3D outfits&r (Santa, Elf, Maid, Starry Wizard, Astronaut and Cat), and &eFirmware&r.',
+       'Pet (&bP&r or feather), hand-feed &eredstone&r, or carry on your back (&bV&r) for Firmware passives (gentle regen, speed, item/XP magnet or auto-torches), Emergency SOS shield, and Drive overflow storage!'],
+      [C], deps=['bubie'], optional=True, sub=('Roupas 3D, Firmware e Mochila', '3D outfits, Firmware & Backpack'))
     q(c, 'estacao', 5, -1.5, ('Estação do Bubie', 'Bubie Station'),
       ['A casa do Bubie: guarda 27 pilhas e &erecarrega&r o Bubie com &eFE de qualquer cabo&r (Powah, Mekanism, Flux Networks, Voltaic) ou com carvão.',
        'Marque com &bShift + clique&r da Prancheta. Com casa, ele volta sozinho para carregar e descansa à noite: ligue a estação na energia e ele nunca para.',

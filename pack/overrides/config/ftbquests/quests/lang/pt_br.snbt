@@ -239,8 +239,8 @@
 	quest.2152A7C7E4E43E27.quest_desc: ["Monte o &eAwakening Altar&r com 4 &eAwakening Pedestals&r e 4 &eEssence Vessels&r (cheios de essências elementais de fogo, água, terra e ar) para despertar o &6Awakened Supremium&r!"]
 	quest.2152A7C7E4E43E27.quest_subtitle: "Altar do Despertar"
 	quest.2152A7C7E4E43E27.title: "Awakened Supremium"
-	quest.21D4089E77310943.quest_desc: ["Na aba &eStatus&r do menu, &e✎ Editar meu Bubie&r troca a cor do casco, do moletom e da luz da tela, os olhos e a boca.", "Todo mundo no servidor vê o seu visual."]
-	quest.21D4089E77310943.quest_subtitle: "Cores, olhos e boca"
+	quest.21D4089E77310943.quest_desc: ["Na aba &eStatus&r do menu, &e✎ Editar meu Bubie&r troca as cores, olhos, boca, &e6 roupas 3D&r (Papai Noel, Elfo, Maid, Mago Estrelado, Astronauta e Gatinho) e o &eFirmware&r.", "Dê carinho (&bP&r ou pena), alimente com &eredstone&r na mão ou leve nas costas (&bV&r) para ativar passivas do Firmware (regen sutil, velocidade, ímã/radar ou tochas automáticas), Escudo SOS e transbordo pro Drive!"]
+	quest.21D4089E77310943.quest_subtitle: "Roupas 3D, Firmware e Mochila"
 	quest.21D4089E77310943.title: "Editar meu Bubie"
 	quest.21E8A2282FF4DEE6.quest_desc: ["Os &eTier Installers&r transformam uma máquina comum numa &eFactory&r (3, 5, 7 ou 9 slots paralelos!) sem quebrar nada."]
 	quest.21E8A2282FF4DEE6.quest_subtitle: "Máquinas em paralelo"

@@ -239,8 +239,8 @@
 	quest.2152A7C7E4E43E27.quest_desc: ["Build the &eAwakening Altar&r with 4 &eAwakening Pedestals&r and 4 &eEssence Vessels&r (filled with fire, water, earth and air essences) to craft &6Awakened Supremium&r!"]
 	quest.2152A7C7E4E43E27.quest_subtitle: "Awakening Altar"
 	quest.2152A7C7E4E43E27.title: "Awakened Supremium"
-	quest.21D4089E77310943.quest_desc: ["In the &eStatus&r tab of the menu, &e✎ Edit my Bubie&r changes the casing, hoodie and screen-light colours, the eyes and the mouth.", "Everyone on the server sees your look."]
-	quest.21D4089E77310943.quest_subtitle: "Colors, eyes \\& mouth"
+	quest.21D4089E77310943.quest_desc: ["In the &eStatus&r tab, &e✎ Edit my Bubie&r customizes colours, eyes, mouth, &e6 3D outfits&r (Santa, Elf, Maid, Starry Wizard, Astronaut and Cat), and &eFirmware&r.", "Pet (&bP&r or feather), hand-feed &eredstone&r, or carry on your back (&bV&r) for Firmware passives (gentle regen, speed, item/XP magnet or auto-torches), Emergency SOS shield, and Drive overflow storage!"]
+	quest.21D4089E77310943.quest_subtitle: "3D outfits, Firmware \\& Backpack"
 	quest.21D4089E77310943.title: "Edit my Bubie"
 	quest.21E8A2282FF4DEE6.quest_desc: ["&eTier Installers&r upgrade a regular machine into a &eFactory&r (3, 5, 7 or 9 parallel slots!) right in place."]
 	quest.21E8A2282FF4DEE6.quest_subtitle: "Parallel factories"

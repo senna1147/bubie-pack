@@ -1,5 +1,16 @@
 # Changelog — Bubie Pack
 
+## 1.6.0 (2026-12-16)
+Safe to update from 1.5.4 (all existing quests and Bubies keep their progress and inventory).
+### Updated
+- **Bubie 3.1.0** (major update from 2.6.1):
+  - **CRT Voice & Living Screen:** 22 custom synthesized CRT sounds, eye tracking toward nearby players, animated bouncing screensaver, static glitch on damage/startle, animated charging % bar, and live mini CRT avatar + name/status badge in Bubie Cam.
+  - **World Reactions & Interactions:** petting (`P` key or feather) with ADORE hearts + heal, hand-feeding Redstone Dust/Blocks, shift-spam wave-back, rain head-shielding, campfire hand-warming (`COZY`), lightning startle, Creeper alert, cat/parrot adore, idle Bubie chats, and glowing 3D DJ headphones.
+  - **Backpack Companion (`V` key) + Firmware & Chip Synergy:** carry a Bubie on your back (visible in 3rd person & multiplayer) with Firmware passives (**Shy** gentle regen even when hungry, **Energetic** +8% speed, **Curious** item/XP magnet + wider ore radar, **Cozy** auto-torches in darkness), universal **Emergency SOS Shield** below 2 hearts, low-durability tool warning, **Drive overflow storage** when your inventory is full, and Speed/Range/Efficiency Chip synergy.
+  - **Outfits, Advancements & UI Polish:** redesigned 3D Maid outfit + 3 new 3D outfits (Starry Wizard, Astronaut, Cat), 7 Bubie advancements, and polished Look Editor / Bubie menu UI.
+- Updated **Minecraft Console** (formerly Skuld, `1.2.0`) modlist metadata and author handle (`senna1147`).
+- Updated the Bubie questbook entry with 3D outfits, Firmware, and Backpack companion tips.
+
 ## 1.5.4 (2026-12-11)
 Safe to update from 1.5.3 (all 133 existing quests keep their progress).
 ### New
